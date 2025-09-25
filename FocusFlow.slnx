@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="FocusFlow.Migrations/FocusFlow.Migrations.csproj" Id="fc64f3ca-7855-44fd-96db-5fceec704768" />
+    <Project Path="src/FocusFlow.Core/FocusFlow.Core.csproj" />
+    <Project Path="src/FocusFlow.Infrastructure/FocusFlow.Infrastructure.csproj" Id="2905ccbb-a061-4f90-b1db-852f5c7701fc" />
+    <Project Path="src/FocusFlow.Mobile/FocusFlow.Mobile.csproj">
+      <Deploy Solution="Debug|*" />
+    </Project>
+  </Folder>
+</Solution>
